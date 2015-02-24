@@ -13,3 +13,4 @@
 * 2x 1kΩ Resistor
 * 6x 3D printed cube sides
 * 6x 3D printed LED holders
+* 2x TIP120 Transistor
