@@ -7,4 +7,4 @@ And here is the result :)
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=qCtdWFLZ4DE
 " target="_blank"><img src="http://img.youtube.com/vi/qCtdWFLZ4DE/0.jpg" 
-alt="SmartCube" width="800" height="600" border="5" /></a>
+alt="SmartCube" width="640" height="480" border="5" /></a>
